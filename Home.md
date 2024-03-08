@@ -2,6 +2,6 @@
 
 Welcome to the _SapMachine Manager_ wiki! Please see the links below for assistance with the following topics:
 
-[Installation](https://github.com/SAP/sapmachine-manager-for-macos/wiki/)
+[Installation](https://github.com/SAP/sapmachine-manager-for-macos/wiki/Installation)
 
 [How to install a new SapMachine release](https://github.com/SAP/sapmachine-manager-for-macos/wiki/How-to-install-a-new-SapMachine-release)
