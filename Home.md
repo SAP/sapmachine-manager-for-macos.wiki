@@ -9,3 +9,6 @@ Welcome to the _SapMachine Manager_ wiki! Please see the links below for assista
 [How to uninstall a SapMachine release](https://github.com/SAP/sapmachine-manager-for-macos/wiki/How-to-uninstall-a-SapMachine-release)
 
 [How to create SapMachine installer packages](https://github.com/SAP/sapmachine-manager-for-macos/wiki/How-to-create-SapMachine-installer-packages)
+
+[How to deactivate automatic updates](https://github.com/SAP/sapmachine-manager-for-macos/wiki/How-to-deactivate-automatic-updates)
+
