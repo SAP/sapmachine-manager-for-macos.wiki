@@ -14,7 +14,7 @@ Right-click on the release you want to uninstall, click on **Delete this SapMach
 
 **Option 3:**
 
-Left-click on the release you want to uninstall and press **Cmd * Delete**. Confirm by clicking on **Delete**. The uninstalled release will automatically be removed from the list.
+Left-click on the release you want to uninstall, press **Cmd * Delete** and confirm by clicking on **Delete**. The uninstalled release will automatically be removed from the list.
 
 
 
