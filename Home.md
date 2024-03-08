@@ -5,3 +5,5 @@ Welcome to the _SapMachine Manager_ wiki! Please see the links below for assista
 [Installation](https://github.com/SAP/sapmachine-manager-for-macos/wiki/Installation)
 
 [How to install a new SapMachine release](https://github.com/SAP/sapmachine-manager-for-macos/wiki/How-to-install-a-new-SapMachine-release)
+
+[How to uninstall a SapMachine release](https://github.com/SAP/sapmachine-manager-for-macos/wiki/How-to-uninstall-a-SapMachine-release)
