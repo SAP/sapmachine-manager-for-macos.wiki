@@ -8,4 +8,4 @@ You can now select which SapMachine release and type you want to install. Click 
 
 <img src="https://github.com/SAP/sapmachine-manager-for-macos/assets/160166738/3ae1427c-2e81-4923-9fb3-e75b1f74a123" width="400">
 
-All releases installed on your device are listed here. The green check mark indicates, that the installed versions are up to date. Click [here](https://github.com/SAP/sapmachine-manager-for-macos/wiki/Legend) if you want further information on the different symbols and their meaning.
+All releases installed on your device are listed here. The green check mark indicates, that the installed versions are up to date. Click [here](https://github.com/SAP/sapmachine-manager-for-macos/wiki/Legend), if you want further information on the different symbols and their meaning.
