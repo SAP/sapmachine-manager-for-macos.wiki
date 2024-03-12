@@ -8,4 +8,4 @@ _Note_: If you don't want to install the recommended version of SapMachine, unch
 
 <img src="https://github.com/SAP/sapmachine-manager-for-macos/assets/160166738/d8fee4c1-caf2-4310-86e5-b1b9c7a23f38" width="500">
 
-This is the main menu of _SapMachine Manager_. All releases on installed on your device are listed here.   
+This is the main menu of _SapMachine Manager_. All releases installed on your device are listed here.   
