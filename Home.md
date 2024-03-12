@@ -4,11 +4,11 @@ Welcome to the _SapMachine Manager_ wiki! Please see the links below for assista
 
 🛠️ [Installation](https://github.com/SAP/sapmachine-manager-for-macos/wiki/Installation)
 
-⬇️ [How to install a new SapMachine release](https://github.com/SAP/sapmachine-manager-for-macos/wiki/How-to-install-a-new-SapMachine-release)
+⬇️ [Install a new SapMachine release](https://github.com/SAP/sapmachine-manager-for-macos/wiki/How-to-install-a-new-SapMachine-release)
 
-🗑️  [How to uninstall a SapMachine release](https://github.com/SAP/sapmachine-manager-for-macos/wiki/How-to-uninstall-a-SapMachine-release)
+🗑️  [Uninstall a SapMachine release](https://github.com/SAP/sapmachine-manager-for-macos/wiki/How-to-uninstall-a-SapMachine-release)
 
-📦 [How to create SapMachine installer packages](https://github.com/SAP/sapmachine-manager-for-macos/wiki/How-to-create-SapMachine-installer-packages)
+📦 [Create SapMachine installer packages](https://github.com/SAP/sapmachine-manager-for-macos/wiki/How-to-create-SapMachine-installer-packages)
 
 📤 [How to deactivate automatic updates](https://github.com/SAP/sapmachine-manager-for-macos/wiki/How-to-deactivate-automatic-updates)
 
