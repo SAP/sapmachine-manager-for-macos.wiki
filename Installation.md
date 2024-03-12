@@ -1,5 +1,5 @@
 1. Download _SapMachine Manager_.
-2. Copy _SapMachine Manager_ to the Applications folder on your Mac and launch the application.
+2. Launch the application. You should see the following window:
 <img src="https://github.com/SAP/sapmachine-manager-for-macos/assets/160166738/53f949da-52eb-40e5-ad09-ad6cd5b48497" width="500">
 
 3. You'll be asked if you would like to install _SapMachine_. Click on **Install** and wait for the process to complete. 
