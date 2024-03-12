@@ -26,6 +26,12 @@ _SapMachine_ Manager can be deployed via MDM. App settings can be updated and ma
 <img src="https://github.com/SAP/sapmachine-manager-for-macos/assets/160166738/05e2b981-eb06-4899-9e38-cdd2233b6373" width="500">
 
 
+Have a look below to see how the process of creating a SapMachine installer package looks like:
+
+![](https://github.com/SAP/sapmachine-manager-for-macos/blob/main/readme_images/PackageGif.gif)
+
+
+
 
 
 
