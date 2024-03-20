@@ -1,9 +1,9 @@
-1. Launch SapMachine Manager.
-2. Go to **File** > click on **Install** SapMachine. Alternatively you can press **Cmd + I**. After clicking on **Next**, the following window should open:
+1. Launch _SapMachine Manager_.
+2. Go to **File** > click on **Install** SapMachine. Alternatively you can press **Cmd + I**. After clicking **Next**, the following window should open:
 
 <img src="https://github.com/SAP/sapmachine-manager-for-macos/assets/160166738/5689af8e-6e33-4176-9e70-cf4df9e06915" width="400"> 
 
-You can now select which SapMachine release and type you want to install. Click on **Next** to proceed. A green check mark appears if the installation was successful. Click on **Close**. You should now see the following window:
+You can now select which SapMachine release and type you want to install. Click **Next** to proceed. A green check mark appears if the installation was successful. Click **Close**. You should now see the following window:
 
 
 <img src="https://github.com/SAP/sapmachine-manager-for-macos/assets/160166738/3ae1427c-2e81-4923-9fb3-e75b1f74a123" width="400">
