@@ -2,7 +2,7 @@ _Note_: Package creation requires SAP's open-source application _Script2Pkg_ 1.1
 _SapMachine_ Manager can be deployed via MDM. App settings can be updated and managed through MDM as well, which is a useful feature, especially for Mac admins.
 
 1. Launch _SapMachine Manager_.
-2. Go to **File** > click on **Build SapMachine Installer Package**. Alternatively you can press **Cmd + B** to open the following window:
+2. Go to **File** > click **Build SapMachine Installer Package**. Alternatively you can press **Cmd + B** to open the following window:
 
 <img src="https://github.com/SAP/sapmachine-manager-for-macos/assets/160166738/78d0bf0c-30e3-408a-a0be-6f3da7a535dd" width="400">
 
