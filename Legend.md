@@ -4,7 +4,7 @@ There are 3 different symbols that can appear in the list of installed releases 
 
 
 * The **green check mark** indicates, that the installed release is up to date.
-* The **red exclamation mark** indicates, that the installed version can be updated.
+* The **red exclamation mark** indicates, that there's an update available for the installed version.
 * The **orange question mark** indicates, that the installed version is not supported anymore and thus should be deleted from your Mac.
 
 
