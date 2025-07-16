@@ -1,3 +1,7 @@
+![SapMachine Manager Banner](https://github.com/SAP/sapmachine-manager-for-macos/blob/main/readme_images/banner.png)
+
+<br/>
+
 There are 3 different symbols that can appear in the list of installed releases in _SapMachine Manager_ as shown in the image below.
 
 <img src="https://github.com/SAP/sapmachine-manager-for-macos/assets/160166738/4fa62d02-b1a4-4189-83f9-e466f5c70cfb" width="500">
