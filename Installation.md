@@ -1,4 +1,8 @@
-1. Download _SapMachine Manager_.
+![SapMachine Manager Banner](https://github.com/SAP/sapmachine-manager-for-macos/blob/main/readme_images/banner.png)
+
+<br/>
+
+1. Download and install the [latest _SapMachine Manager_ installer package](https://github.com/SAP/sapmachine-manager-for-macos/releases/latest).
 2. Launch the application. You should see the following window:
 <img src="https://github.com/SAP/sapmachine-manager-for-macos/assets/160166738/53f949da-52eb-40e5-ad09-ad6cd5b48497" width="500">
 
