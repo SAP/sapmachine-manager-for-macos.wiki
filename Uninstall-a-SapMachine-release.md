@@ -1,3 +1,7 @@
+![SapMachine Manager Banner](https://github.com/SAP/sapmachine-manager-for-macos/blob/main/readme_images/banner.png)
+
+<br/>
+
 There are multiple ways to uninstall a SapMachine release. Since you can't undo this action, always make sure to check the selected release before uninstalling. 
 
 **Option 1:**
