@@ -1,3 +1,7 @@
+![SapMachine Manager Banner](https://github.com/SAP/sapmachine-manager-for-macos/blob/main/readme_images/banner.png)
+
+<br/>
+
 _Note_: Package creation requires SAP's open-source application _Script2Pkg_ 1.1.0 or later. _Script2Pkg_ can be downloaded free of charge from the official [SAP GitHub](https://github.com/SAP/script-to-package-tool-for-macos). 
 _SapMachine_ Manager can be deployed via MDM. App settings can be updated and managed through MDM as well, which is a useful feature, especially for Mac admins.
 
