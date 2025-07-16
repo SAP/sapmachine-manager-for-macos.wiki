@@ -1,3 +1,7 @@
+![SapMachine Manager Banner](https://github.com/SAP/sapmachine-manager-for-macos/blob/main/readme_images/banner.png)
+
+<br/>
+
 Automatic updates are activated by default. If you want to deactivate them, go to _**SapMachine Manager**_ > click on **Settings**. Alternatively press **Cmd + ,**. The following window should open:
 
 <img src="https://github.com/SAP/sapmachine-manager-for-macos/assets/160166738/f4fe7db6-e8a7-4448-80ac-d1163fd119dd" width="400">
