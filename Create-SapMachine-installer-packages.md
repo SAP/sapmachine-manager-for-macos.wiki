@@ -24,7 +24,7 @@
 
 6. The package will automatically be passed to _Script2Pkg_ for package creation. The source folder of the package is displayed in the Finder, so you can move, change or delete it as you wish. The installer package is stored in the same location and with the same name as the source script. The Finder window opens automatically and will look like the image below:
 
-<img src="https://github.com/SAP/sapmachine-manager-for-macos/assets/160166738/05e2b981-eb06-4899-9e38-cdd2233b6373" width="500">
+<img src="https://github.com/SAP/sapmachine-manager-for-macos/blob/main/readme_images/package_create_finish.png" width="927">
 
 
 
