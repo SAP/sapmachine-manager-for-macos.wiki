@@ -6,4 +6,4 @@ Notifications about new major releases of SapMachine are turned on by default. I
 
 <img src="https://github.com/SAP/sapmachine-manager-for-macos/assets/160166738/f4fe7db6-e8a7-4448-80ac-d1163fd119dd" width="400">
 
- Check the box next to _Don't notify me about new major releases_ to turn off notifications.
+ Check the box next to **Don't notify me about new major releases** to turn off notifications.
