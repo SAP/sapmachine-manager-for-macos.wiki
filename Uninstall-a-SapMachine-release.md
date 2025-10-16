@@ -6,8 +6,7 @@ There are multiple ways to uninstall a SapMachine release. Since you can't undo 
 
 **Option 1:**
 
-Left-click on the release you want to uninstall. As in the screenshot below, the selected release should be highlighted blue. Go to **File** > click **Delete Selected SapMachine** and confirm by clicking **Delete**. The uninstalled release will automatically be removed from the list.
-
+Left-click on the release you want to uninstall. As in the screenshot below, the selected release should be highlighted blue. Go to **File** > click **Delete Selected SapMachine** and confirm by clicking **Delete**. The uninstalled release will automatically be removed from the list.<br/>
 <img src="https://github.com/SAP/sapmachine-manager-for-macos/blob/main/readme_images/release_delete_menu.png" width="740">
 
 **Option 2:**
