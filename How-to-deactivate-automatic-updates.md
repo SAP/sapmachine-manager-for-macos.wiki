@@ -6,6 +6,6 @@ Automatic updates are activated by default. If you want to deactivate them, go t
 
 <img src="https://github.com/SAP/sapmachine-manager-for-macos/blob/main/readme_images/settings_general.png" width="612">
 
-Uncheck the box next to _Automatically download and install updates_ to deactivate automatic updates. If the checkbox is grayed-out, automatic updates have been configured by your organization and the setting cannot be changed.
+Uncheck the box next to **Automatically download and install updates** to deactivate automatic updates. If the checkbox is grayed-out, automatic updates have been configured by your organization and the setting cannot be changed.
 
 
