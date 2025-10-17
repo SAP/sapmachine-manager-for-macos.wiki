@@ -8,7 +8,7 @@ You can uninstall _SapMachine Manager_ by following these steps:
 2. Open the **Applications** folder.
 3. Right-click _SapMachine Manager_ and select **Move to Trash**.
 
-<img src="https://github.com/SAP/sapmachine-manager-for-macos/blob/main/readme_images/UninstallationWindow.png" width="1032">
+<img src="https://github.com/SAP/sapmachine-manager-for-macos/blob/main/readme_images/UninstallationWindow.png" width="966">
 
 **The following files and folders must be deleted to completely uninstall _SapMachine Manager_**:
 
