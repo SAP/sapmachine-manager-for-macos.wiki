@@ -5,6 +5,8 @@
 >[!IMPORTANT]
 >Package creation requires SAP's open-source application _Script2Pkg_ 1.1.0 or later. The latest version of _Script2Pkg_ can be downloaded free of charge from the official [SAP GitHub](https://github.com/SAP/script-to-package-tool-for-macos/releases/latest). 
 
+<br/>
+
 1. Launch _SapMachine Manager_.
 2. Go to **File** > click **Build SapMachine Installer Package**. Alternatively you can press **Cmd + B** to open the following window:
 
