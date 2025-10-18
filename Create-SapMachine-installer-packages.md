@@ -2,7 +2,7 @@
 
 <br/>
 
->[!NOTE]
+>[!IMPORTANT]
 >Package creation requires SAP's open-source application _Script2Pkg_ 1.1.0 or later. The latest version of _Script2Pkg_ can be downloaded free of charge from the official [SAP GitHub](https://github.com/SAP/script-to-package-tool-for-macos/releases/latest). 
 
 1. Launch _SapMachine Manager_.
